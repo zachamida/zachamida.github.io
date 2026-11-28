@@ -13,7 +13,7 @@ export function ScienceCenterContent() {
       <section>
         <h2 className="text-2xl font-semibold mb-4">Project Overview</h2>
         <p className="text-gray-400 mb-4">
-          Science Center turns a scientific paper into short narrated explainer videos. It picks the
+          The AI Thoughts Project turns a scientific paper into short narrated explainer videos. It picks the
           paper&apos;s best idea and makes two videos about it:
           <strong className="text-gray-300"> Simply Explained</strong> (under a minute, for a general
           audience) and <strong className="text-gray-300">Deep Dive</strong> (step by step, under three

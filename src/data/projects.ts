@@ -3,9 +3,9 @@ import { Project } from '@/types/project';
 export const projects: Project[] = [
   {
     id: 'science-center',
-    title: 'Science Center',
+    title: 'AI Thoughts Project',
     description: 'An automated pipeline that turns scientific papers into narrated, animated explainer Shorts in English, French and Arabic, grounding every claim in the paper and building a knowledge graph of the ideas it has seen.',
-    type: 'industry',
+    type: 'research',
     technologies: ['Python', 'Azure OpenAI', 'Azure Document Intelligence', 'Azure Speech', 'Manim', 'FFmpeg', 'YouTube Data API', 'Azure Container Apps', 'Terraform'],
     date: '2026',
     url: '/projects/science-center',

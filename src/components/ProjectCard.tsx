@@ -88,7 +88,7 @@ export function ProjectCard({
                 Open Source
               </span>
             )}
-            <span className="px-3 py-1 text-sm rounded-full bg-blue-900 text-blue-200">
+            <span className="px-3 py-1 text-sm rounded-full bg-blue-900 text-blue-200 capitalize">
               {type}
             </span>
           </div>

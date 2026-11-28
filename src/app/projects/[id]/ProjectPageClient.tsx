@@ -93,7 +93,7 @@ export default function ProjectPageClient({ id }: ProjectPageClientProps) {
         <header className="mb-8">
           <h1 className="text-4xl font-bold mb-4">{project.title}</h1>
           <div className="flex items-center gap-4 mb-4">
-            <span className="px-3 py-1 text-sm rounded-full bg-blue-900 text-blue-200">
+            <span className="px-3 py-1 text-sm rounded-full bg-blue-900 text-blue-200 capitalize">
               {project.type}
             </span>
             <span className="text-gray-400">{project.date}</span>
