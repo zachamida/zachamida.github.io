@@ -2,6 +2,23 @@ import { Project } from '@/types/project';
 
 export const projects: Project[] = [
   {
+    id: 'science-center',
+    title: 'Science Center',
+    description: 'An automated pipeline that turns scientific papers into narrated, animated explainer Shorts in English, French and Arabic, grounding every claim in the paper and building a knowledge graph of the ideas it has seen.',
+    type: 'industry',
+    technologies: ['Python', 'Azure OpenAI', 'Azure Document Intelligence', 'Azure Speech', 'Manim', 'FFmpeg', 'YouTube Data API', 'Azure Container Apps', 'Terraform'],
+    date: '2026',
+    url: '/projects/science-center',
+    image: '/images/projects/science-center.png',
+    liveUrl: 'https://www.youtube.com/channel/UCdb4Sv7b8Q40trzjuTNUEDQ',
+    hasDetailPage: true,
+    highlights: [
+      'Paper to published YouTube Short in one unattended nightly run',
+      'Quote and support checks keep every claim grounded in the source paper',
+      'Two versions (Simply Explained, Deep Dive) in three languages per idea'
+    ]
+  },
+  {
     id: 'ai-committee',
     title: 'AI Committee',
     description: 'An AI-powered multi-agent evaluation system using CrewAI to assess grant applications at scale, producing scored results with structured feedback via Azure Durable Functions.',

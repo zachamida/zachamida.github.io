@@ -15,6 +15,7 @@ import { OilFieldPlanningContent } from '@/components/OilFieldPlanningContent';
 import { AzureDevOpsAICoderContent } from '@/components/AzureDevOpsAICoderContent';
 import { AICommitteeContent } from '@/components/AICommitteeContent';
 import { RAGProjectsContent } from '@/components/RAGProjectsContent';
+import { ScienceCenterContent } from '@/components/ScienceCenterContent';
 import { getOriginalProjectUrl, canFetchProjectContent } from '@/lib/projectUrls';
 
 interface ProjectPageClientProps {
@@ -156,6 +157,8 @@ export default function ProjectPageClient({ id }: ProjectPageClientProps) {
           <AICommitteeContent />
         ) : project.id === 'rag-applications' ? (
           <RAGProjectsContent />
+        ) : project.id === 'science-center' ? (
+          <ScienceCenterContent />
         ) : canFetchProjectContent(project.id) && (
           <ProjectContentParser
             projectId={project.id}
